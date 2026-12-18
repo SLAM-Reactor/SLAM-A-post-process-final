@@ -4,7 +4,7 @@ Goal: before trusting the pyvista HTML render of the NFP=3 GVEC equilibrium
 next to its DESC coilset (`coils_and_gvec_NFP3/SLNAMified_NFP3_A10p1_L_over_R_1p0_SLAM-A-lowcur.html`),
 verify the two actually agree: trace the DESC coilset field and check the
 Poincare points land on the GVEC flux surfaces. Same check as the NFP=2
-SLAM/SLNAM comparison in `GVEC_f67/post-process/` (goal 1 there), redone
+SLAM/SLNAM comparison in `GVEC_f78/post-process/` (goal 1 there), redone
 here for the NFP=3 case with hardcoded paths/flat layout.
 
 Inputs (both already existed, not generated here):

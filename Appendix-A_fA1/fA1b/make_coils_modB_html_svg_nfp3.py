@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Post-process the NFP=3 GVEC |B| surface with its DESC coilset in PyVista,
-same recipe/controls as GVEC_f67/post-process/plot_coils_gvec_modB_3d.py.
+same recipe/controls as GVEC_f78/post-process/plot_coils_gvec_modB_3d.py.
 
 This script has two jobs:
 

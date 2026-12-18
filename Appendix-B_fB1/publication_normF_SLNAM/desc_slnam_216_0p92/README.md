@@ -3,7 +3,7 @@
 Same procedure as `../desc_slam_128_0p65` (SLAM_BEST), on the SLNAM_BEST boundary.
 
 1. `export_gvec_boundary.py` (gvec-env, login node): rho=1 surface of GVEC SLNAM_BEST
-   (`../../../GVEC_f67/parameter_SLNAM_216_0p92_nelems32_mn12_34_final.ini`, 216 turns, rho=0.92, clean1e-3)
+   (`../../../GVEC_f78/parameter_SLNAM_216_0p92_nelems32_mn12_34_final.ini`, 216 turns, rho=0.92, clean1e-3)
    on 196 theta x 256 constant-phi planes -> `gvec_boundary_SLNAM_216_0p92_clean1em3.npz`.
 2. `solve_slnam216_cyl.py M N` (desc-env): cylindrical fit (zeta=None, no omega) at M_fit, N_fit, padded to
    L20 M10 N20, vacuum, Psi = 0.038785 x 0.92^2, 500 iterations at tolerance 1e-8.

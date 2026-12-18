@@ -15,7 +15,7 @@ import gvec
 import numpy as np
 import xarray as xr
 
-GVEC_DIR = Path(__file__).resolve().parents[2] / "GVEC_f67"  # SLNAM_BEST (pre-SLAM) equilibrium
+GVEC_DIR = Path(__file__).resolve().parents[2] / "GVEC_f78"  # SLNAM_BEST (pre-SLAM) equilibrium
 INI = "parameter_SLNAM_216_0p92_nelems32_mn12_34_final.ini"
 STATE = "SLNAM_216_0p92_nelems32_mn12_34_State_final.dat"
 OUT = os.path.abspath("normF_GVEC_SLNAM_BEST_phi_planes.npz")

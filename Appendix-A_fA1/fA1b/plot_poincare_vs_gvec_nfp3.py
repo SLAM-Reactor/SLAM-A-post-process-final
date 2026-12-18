@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Overlay the DESC NFP=3 coilset Poincare trace on the GVEC flux surfaces,
-styled the same as GVEC_f67/post-process/plot_poincare_vs_gvec.py
+styled the same as GVEC_f78/post-process/plot_poincare_vs_gvec.py
 (figures/poincare_vs_gvec_SLNAM.png): black GVEC curves, blue Poincare dots,
 one panel per phi plane, equal aspect."""
 

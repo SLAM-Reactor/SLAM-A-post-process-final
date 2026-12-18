@@ -6,7 +6,7 @@ Planes: cylindrical phi = 0 and pi/2, the same planes for both codes. Grid: rho 
 1. `export_desc_normF.py` (desc-env): DESC `desc_slnam_216_0p92/eq_slnam216_0p92_cyl_f9n18_L20M10N20.h5`
    -> `normF_DESC_SLNAM_cyl_f9n18_phi_planes.npz` (rho computed in chunks of 10; the volume average is taken on
    DESC's own grid, so it does not depend on the chunk).
-2. `export_gvec_normF.py` (gvec-env): GVEC SLNAM_BEST (`../../GVEC_f67/parameter_SLNAM_216_0p92_nelems32_mn12_34_final.ini`)
+2. `export_gvec_normF.py` (gvec-env): GVEC SLNAM_BEST (`../../GVEC_f78/parameter_SLNAM_216_0p92_nelems32_mn12_34_final.ini`)
    exactly on the phi planes (Newton for GVEC zeta per (rho, theta), |phi - phi0| < 1e-12 rad, no interpolation of
    field values) -> `normF_GVEC_SLNAM_BEST_phi_planes.npz`.
 3. `plot_normF_publication.py` (numpy + matplotlib only; all settings at the top) ->

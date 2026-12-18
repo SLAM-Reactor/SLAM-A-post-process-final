@@ -6,12 +6,12 @@ Appendix B / Figure B1 of the paper.
 ## Retained Equilibria
 
 GVEC: the pre-SLAM GVEC equilibrium (`SLNAM_BEST`) is not duplicated here. It is
-read from `../GVEC_f67/`:
+read from `../GVEC_f78/`:
 
 ```text
-../GVEC_f67/parameter_SLNAM_216_0p92_nelems32_mn12_34_final.ini
-../GVEC_f67/SLNAM_216_0p92_nelems32_mn12_34_State_final.dat
-../GVEC_f67/surface_2_SLNAM_1p0_216_0p92_clean1e-3_axis_x1m0p01-Gframe.nc
+../GVEC_f78/parameter_SLNAM_216_0p92_nelems32_mn12_34_final.ini
+../GVEC_f78/SLNAM_216_0p92_nelems32_mn12_34_State_final.dat
+../GVEC_f78/surface_2_SLNAM_1p0_216_0p92_clean1e-3_axis_x1m0p01-Gframe.nc
 ```
 
 DESC:
@@ -54,4 +54,4 @@ publication_normF_SLNAM/export_desc_normF.py
 publication_normF_SLNAM/export_gvec_normF.py
 ```
 
-`export_gvec_normF.py` reads the SLNAM_BEST equilibrium from `../GVEC_f67/`.
+`export_gvec_normF.py` reads the SLNAM_BEST equilibrium from `../GVEC_f78/`.
